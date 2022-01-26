@@ -8,6 +8,9 @@ Welcome to the bfe wiki!
 历史文章：
 * 2022.01.25, [BFE开源项目2021年回顾和致谢](https://github.com/bfenetworks/bfe/wiki/BFE%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE2021%E5%B9%B4%E5%9B%9E%E9%A1%BE%E5%92%8C%E8%87%B4%E8%B0%A2)
 * 2022.01.18, [为BFE编写扩展插件(1) – 回调点](https://segmentfault.com/a/1190000041303038)
+* 2022.01.11, [BFE Server v1.5.0 发布！](https://mp.weixin.qq.com/s/GlCtEdi3HxSq0onel1exBw)
+* 2021.12.29, [【视频分享】BFE：企业级七层负载均衡开源软件](https://mp.weixin.qq.com/s/wJfObS_KlZWZM6XlT8swiA)
+* 2021.12.24, [BFE开源项目通过工信部电子标准院开源项目成熟度评估](https://mp.weixin.qq.com/s/CbGKcaeNb7FljjGlloNikg)
 * 2021.12.21, [使用BFE如何实现地址透传](https://segmentfault.com/a/1190000041156135)
 * 2021.12.15, [BFE Server v1.4.0及BFE控制面组件v.0.0.2发布！](https://segmentfault.com/a/1190000041122695)
 * 2021.12.14, [如何基于BFE做灰度发布](https://segmentfault.com/a/1190000041112308)
