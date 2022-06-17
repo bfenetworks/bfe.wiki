@@ -6,10 +6,8 @@
 
 # 项目详情
 
-我们从已报名的众多优秀学生中，确定了部分入选的实习生。
-
+已有部分入选的实习生从众多优秀报名者中脱颖而出，并确定题目，开始了工作。
 已开始的题目的详细情况，见下表。
-
 （若你对我们的其他题目感兴趣，依然欢迎联系我们进行报名。见[BFE开源之星Intern招募](https://github.com/bfenetworks/bfe/wiki/BFE%E5%BC%80%E6%BA%90%E4%B9%8B%E6%98%9FIntern%E6%8B%9B%E5%8B%9F))
 
 | Intern（姓名\|Github ID） | Mentor（姓名\|Github ID）  | 所选题目                                                     | 进度追踪                                                     |
