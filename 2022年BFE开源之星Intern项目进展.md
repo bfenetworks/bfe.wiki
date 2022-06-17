@@ -8,7 +8,7 @@
 
 已有部分入选的实习生从众多优秀报名者中脱颖而出，并确定题目，开始了工作。
 
-已开始的实习生及选题的详情和进度，见下表。（若您希望参与本次项目的[其他题目](https://github.com/bfenetworks/bfe/wiki/BFE%E5%BC%80%E6%BA%90%E4%B9%8B%E6%98%9FIntern%E6%8B%9B%E5%8B%9F#研发内容)，欢迎[立即报名](https://github.com/bfenetworks/bfe/wiki/BFE%E5%BC%80%E6%BA%90%E4%B9%8B%E6%98%9FIntern%E6%8B%9B%E5%8B%9F#申请方式))
+已开始的实习生选题详情和进度，见下表。（若您希望参与本次项目的[其他题目](https://github.com/bfenetworks/bfe/wiki/BFE%E5%BC%80%E6%BA%90%E4%B9%8B%E6%98%9FIntern%E6%8B%9B%E5%8B%9F#研发内容)，欢迎[立即报名](https://github.com/bfenetworks/bfe/wiki/BFE%E5%BC%80%E6%BA%90%E4%B9%8B%E6%98%9FIntern%E6%8B%9B%E5%8B%9F#申请方式))
 
 | Intern（姓名\|Github ID） | Mentor（姓名\|Github ID）  | 所选题目                                                     | 进度追踪                                                     |
 | ------------------------- | -------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
