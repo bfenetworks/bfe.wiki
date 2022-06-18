@@ -12,7 +12,7 @@
 
 | Intern（姓名\|Github ID） | Mentor（姓名\|Github ID）  | 所选题目                                                     | 进度追踪                                                     |
 | ------------------------- | -------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 李楠 \| [loheagn](https://github.com/loheagn)           | 林明 \| [zhugelianglongming](https://github.com/zhugelianglongming) | [请求重定向(Redirect)](https://github.com/bfenetworks/ingress-bfe/issues/53) | [查看项目进度](https://github.com/orgs/bfenetworks/projects/3/views/1) |
+| 李楠 \| [loheagn](https://github.com/loheagn)           | 林明 \| [zhugelianglongming](https://github.com/zhugelianglongming) | [请求重定向(Redirect)](https://github.com/bfenetworks/ingress-bfe/issues/53) | [查看进度](https://github.com/orgs/bfenetworks/projects/3/views/1) |
 
 # 项目成果
 
