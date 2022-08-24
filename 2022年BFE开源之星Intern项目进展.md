@@ -32,3 +32,6 @@
 - 对于 Ingress 功能的理解有了明显的提升
 - 需求分析、设计、编码实现、文档编写的能力得到了提升
 - 质量保证相关能力的提升，掌握了 Ingress 场景的自动化回归测试
+
+李楠同学的实习总结，见[BFE Ingress重定向功能实习总结](https://github.com/bfenetworks/ingress-bfe/discussions/74)。
+
